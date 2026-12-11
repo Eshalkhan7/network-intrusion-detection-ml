@@ -1,0 +1,9 @@
+source_file,benign_test_flows,fp_decision_tree,fp_rate_pct_decision_tree,fp_random_forest,fp_rate_pct_random_forest
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36191,182,0.5,174,0.48
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,17140,33,0.19,77,0.45
+Wednesday-workingHours.pcap_ISCX.csv,61524,22,0.04,23,0.04
+Monday-WorkingHours.pcap_ISCX.csv,75596,16,0.02,17,0.02
+Tuesday-WorkingHours.pcap_ISCX.csv,61728,12,0.02,22,0.04
+Friday-WorkingHours-Morning.pcap_ISCX.csv,25910,9,0.03,5,0.02
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,13400,8,0.06,25,0.19
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,22984,6,0.03,7,0.03

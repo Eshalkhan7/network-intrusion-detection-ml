@@ -1,0 +1,4 @@
+model,false_positives,false_negatives,errors,errors_with_identical_features_opposite_label_in_train
+Decision Tree,288,133,421,88.0
+Random Forest,350,82,432,87.0
+Both models wrong (same flow),229,38,267,

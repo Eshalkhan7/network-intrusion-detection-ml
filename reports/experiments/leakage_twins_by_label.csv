@@ -1,0 +1,16 @@
+Label,n_test,no_twin,twin_other_label_only,twin_same_label
+BENIGN,314473,39.7,0.1,60.3
+DoS Hulk,25928,31.0,0.0,69.0
+DDoS,19203,0.1,0.0,99.9
+PortScan,13623,0.3,0.0,99.7
+DoS GoldenEye,1543,48.7,0.0,51.3
+FTP-Patator,890,5.4,0.0,94.6
+DoS slowloris,808,0.9,0.0,99.1
+DoS Slowhttptest,784,2.0,0.0,98.0
+SSH-Patator,483,2.3,0.0,97.7
+Bot,293,35.2,0.7,64.2
+Web Attack - Brute Force,220,5.5,0.0,94.5
+Web Attack - XSS,98,5.1,0.0,94.9
+Infiltration,5,100.0,0.0,0.0
+Web Attack - Sql Injection,3,100.0,0.0,0.0
+Heartbleed,1,100.0,0.0,0.0

@@ -1,0 +1,23 @@
+Train (1765653, 78), validation (378354, 78)
+dummy                {}                                                 val F1=0.0000 FPR=0.0000 (15s)
+--> selected dummy: {}
+logistic_regression  {"C": 0.1, "class_weight": null}                   val F1=0.8642 FPR=0.0249 (47s)
+logistic_regression  {"C": 0.1, "class_weight": "balanced"}             val F1=0.8359 FPR=0.0708 (55s)
+logistic_regression  {"C": 1.0, "class_weight": null}                   val F1=0.8710 FPR=0.0233 (68s)
+logistic_regression  {"C": 1.0, "class_weight": "balanced"}             val F1=0.8432 FPR=0.0688 (66s)
+logistic_regression  {"C": 10.0, "class_weight": null}                  val F1=0.8725 FPR=0.0228 (58s)
+logistic_regression  {"C": 10.0, "class_weight": "balanced"}            val F1=0.8476 FPR=0.0664 (63s)
+--> selected logistic_regression: {'C': 10.0, 'class_weight': None}
+decision_tree        {"max_depth": 10, "class_weight": null}            val F1=0.9904 FPR=0.0014 (60s)
+decision_tree        {"max_depth": 10, "class_weight": "balanced"}      val F1=0.9891 FPR=0.0033 (64s)
+decision_tree        {"max_depth": 20, "class_weight": null}            val F1=0.9971 FPR=0.0008 (95s)
+decision_tree        {"max_depth": 20, "class_weight": "balanced"}      val F1=0.9968 FPR=0.0011 (101s)
+decision_tree        {"max_depth": null, "class_weight": null}          val F1=0.9955 FPR=0.0008 (116s)
+decision_tree        {"max_depth": null, "class_weight": "balanced"}    val F1=0.9960 FPR=0.0008 (94s)
+--> selected decision_tree: {'max_depth': 20, 'class_weight': None}
+random_forest        {"max_depth": 20, "class_weight": null}            val F1=0.9964 FPR=0.0006 (246s)
+random_forest        {"max_depth": 20, "class_weight": "balanced_subsample"} val F1=0.9965 FPR=0.0011 (227s)
+random_forest        {"max_depth": null, "class_weight": null}          val F1=0.9958 FPR=0.0007 (250s)
+random_forest        {"max_depth": null, "class_weight": "balanced_subsample"} val F1=0.9958 FPR=0.0007 (230s)
+--> selected random_forest: {'max_depth': 20, 'class_weight': 'balanced_subsample'}
+Best model on validation: decision_tree

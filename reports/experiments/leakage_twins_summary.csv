@@ -1,0 +1,6 @@
+check,count,pct
+rows in a group of identical features with different labels (all data),1446,0.06
+test flows whose exact features appear in train with the opposite label,161,0.04
+"test flows with a non-timing twin in train, same label",244305,64.57
+"test flows with a non-timing twin in train, only with the other label",167,0.04
+test flows with no non-timing twin in train,133883,35.39

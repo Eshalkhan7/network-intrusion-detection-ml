@@ -1,0 +1,13 @@
+true_label,errors
+BENIGN,288
+Bot,74
+DoS Hulk,20
+PortScan,9
+DDoS,8
+DoS GoldenEye,6
+Web Attack - Brute Force,6
+DoS Slowhttptest,4
+DoS slowloris,2
+Infiltration,2
+SSH-Patator,1
+Web Attack - Sql Injection,1

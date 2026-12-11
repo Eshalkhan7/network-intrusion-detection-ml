@@ -1,0 +1,61 @@
+label,model,detected_pct_leakage_day_holdout,detected_pct_leakage_time_block,detected_pct_seeds,n_leakage_day_holdout,n_leakage_time_block,n_seeds
+BENIGN,decision_tree,0.02,0.04,0.09,375518.0,314468.0,314473.0
+BENIGN,dummy,,,0.0,,,314473.0
+BENIGN,logistic_regression,0.1,0.87,2.32,375518.0,314468.0,314473.0
+BENIGN,random_forest,0.04,0.03,0.11,375518.0,314468.0,314473.0
+Bot,decision_tree,0.0,0.0,74.74,1953.0,292.0,293.0
+Bot,dummy,,,0.0,,,293.0
+Bot,logistic_regression,0.0,100.0,26.62,1953.0,292.0,293.0
+Bot,random_forest,0.0,0.0,87.71,1953.0,292.0,293.0
+DDoS,decision_tree,63.04,99.72,99.96,128016.0,19202.0,19203.0
+DDoS,dummy,,,0.0,,,19203.0
+DDoS,logistic_regression,65.65,76.4,85.39,128016.0,19202.0,19203.0
+DDoS,random_forest,16.54,99.68,99.96,128016.0,19202.0,19203.0
+DoS GoldenEye,decision_tree,,99.74,99.61,,1542.0,1543.0
+DoS GoldenEye,dummy,,,0.0,,,1543.0
+DoS GoldenEye,logistic_regression,,82.1,83.28,,1542.0,1543.0
+DoS GoldenEye,random_forest,,99.81,99.61,,1542.0,1543.0
+DoS Hulk,decision_tree,,96.73,99.92,,25927.0,25928.0
+DoS Hulk,dummy,,,0.0,,,25928.0
+DoS Hulk,logistic_regression,,52.18,89.84,,25927.0,25928.0
+DoS Hulk,random_forest,,96.0,99.92,,25927.0,25928.0
+DoS Slowhttptest,decision_tree,,96.3,99.49,,784.0,784.0
+DoS Slowhttptest,dummy,,,0.0,,,784.0
+DoS Slowhttptest,logistic_regression,,87.5,76.4,,784.0,784.0
+DoS Slowhttptest,random_forest,,97.7,99.62,,784.0,784.0
+DoS slowloris,decision_tree,,88.23,99.75,,807.0,808.0
+DoS slowloris,dummy,,,0.0,,,808.0
+DoS slowloris,logistic_regression,,58.98,87.0,,807.0,808.0
+DoS slowloris,random_forest,,89.84,99.88,,807.0,808.0
+FTP-Patator,decision_tree,,100.0,100.0,,889.0,890.0
+FTP-Patator,dummy,,,0.0,,,890.0
+FTP-Patator,logistic_regression,,74.92,65.39,,889.0,890.0
+FTP-Patator,random_forest,,98.65,99.89,,889.0,890.0
+Heartbleed,decision_tree,,100.0,100.0,,1.0,1.0
+Heartbleed,dummy,,,0.0,,,1.0
+Heartbleed,logistic_regression,,100.0,0.0,,1.0,1.0
+Heartbleed,random_forest,,100.0,100.0,,1.0,1.0
+Infiltration,decision_tree,,0.0,60.0,,5.0,5.0
+Infiltration,dummy,,,0.0,,,5.0
+Infiltration,logistic_regression,,20.0,0.0,,5.0,5.0
+Infiltration,random_forest,,60.0,100.0,,5.0,5.0
+PortScan,decision_tree,0.43,99.52,99.93,90819.0,13622.0,13623.0
+PortScan,dummy,,,0.0,,,13623.0
+PortScan,logistic_regression,0.18,87.86,89.0,90819.0,13622.0,13623.0
+PortScan,random_forest,0.11,99.54,99.99,90819.0,13622.0,13623.0
+SSH-Patator,decision_tree,,99.17,99.79,,482.0,483.0
+SSH-Patator,dummy,,,0.0,,,483.0
+SSH-Patator,logistic_regression,,2.49,0.83,,482.0,483.0
+SSH-Patator,random_forest,,94.19,99.38,,482.0,483.0
+Web Attack - Brute Force,decision_tree,,97.73,97.27,,220.0,220.0
+Web Attack - Brute Force,dummy,,,0.0,,,220.0
+Web Attack - Brute Force,logistic_regression,,0.0,0.0,,220.0,220.0
+Web Attack - Brute Force,random_forest,,99.09,99.55,,220.0,220.0
+Web Attack - Sql Injection,decision_tree,,100.0,66.67,,3.0,3.0
+Web Attack - Sql Injection,dummy,,,0.0,,,3.0
+Web Attack - Sql Injection,logistic_regression,,0.0,0.0,,3.0,3.0
+Web Attack - Sql Injection,random_forest,,100.0,66.67,,3.0,3.0
+Web Attack - XSS,decision_tree,,92.78,100.0,,97.0,98.0
+Web Attack - XSS,dummy,,,0.0,,,98.0
+Web Attack - XSS,logistic_regression,,0.0,0.0,,97.0,98.0
+Web Attack - XSS,random_forest,,89.69,97.96,,97.0,98.0

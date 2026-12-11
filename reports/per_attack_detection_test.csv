@@ -1,0 +1,16 @@
+label,n_test,dummy_detected_pct,logistic_regression_detected_pct,decision_tree_detected_pct,random_forest_detected_pct
+BENIGN,314473,0.0,2.32,0.09,0.11
+DoS Hulk,25928,0.0,89.84,99.92,99.92
+DDoS,19203,0.0,85.39,99.96,99.96
+PortScan,13623,0.0,89.0,99.93,99.99
+DoS GoldenEye,1543,0.0,83.28,99.61,99.61
+FTP-Patator,890,0.0,65.39,100.0,99.89
+DoS slowloris,808,0.0,87.0,99.75,99.88
+DoS Slowhttptest,784,0.0,76.4,99.49,99.62
+SSH-Patator,483,0.0,0.83,99.79,99.38
+Bot,293,0.0,26.62,74.74,87.71
+Web Attack - Brute Force,220,0.0,0.0,97.27,99.55
+Web Attack - XSS,98,0.0,0.0,100.0,97.96
+Infiltration,5,0.0,0.0,60.0,100.0
+Web Attack - Sql Injection,3,0.0,0.0,66.67,66.67
+Heartbleed,1,0.0,0.0,100.0,100.0

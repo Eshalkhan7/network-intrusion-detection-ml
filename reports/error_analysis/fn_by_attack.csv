@@ -1,0 +1,29 @@
+model,label,n_test,missed,miss_rate_pct
+decision_tree,Bot,293,74,25.26
+decision_tree,DDoS,19203,8,0.04
+decision_tree,DoS GoldenEye,1543,6,0.39
+decision_tree,DoS Hulk,25928,20,0.08
+decision_tree,DoS Slowhttptest,784,4,0.51
+decision_tree,DoS slowloris,808,2,0.25
+decision_tree,FTP-Patator,890,0,0.0
+decision_tree,Heartbleed,1,0,0.0
+decision_tree,Infiltration,5,2,40.0
+decision_tree,PortScan,13623,9,0.07
+decision_tree,SSH-Patator,483,1,0.21
+decision_tree,Web Attack - Brute Force,220,6,2.73
+decision_tree,Web Attack - Sql Injection,3,1,33.33
+decision_tree,Web Attack - XSS,98,0,0.0
+random_forest,Bot,293,36,12.29
+random_forest,DDoS,19203,7,0.04
+random_forest,DoS GoldenEye,1543,6,0.39
+random_forest,DoS Hulk,25928,20,0.08
+random_forest,DoS Slowhttptest,784,3,0.38
+random_forest,DoS slowloris,808,1,0.12
+random_forest,FTP-Patator,890,1,0.11
+random_forest,Heartbleed,1,0,0.0
+random_forest,Infiltration,5,0,0.0
+random_forest,PortScan,13623,1,0.01
+random_forest,SSH-Patator,483,3,0.62
+random_forest,Web Attack - Brute Force,220,1,0.45
+random_forest,Web Attack - Sql Injection,3,1,33.33
+random_forest,Web Attack - XSS,98,2,2.04

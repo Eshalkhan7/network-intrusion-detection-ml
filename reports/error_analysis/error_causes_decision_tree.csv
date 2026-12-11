@@ -1,0 +1,8 @@
+error_type,cause,errors,exact_conflicts,median_p_malicious,share_of_errors_pct,top_looks_like
+FP,FP: benign-labelled scan flows in the Thursday infiltration session,170,65,0.9677,40.4,PortScan
+FP,FP: benign web traffic (80/443) that looks like DoS or web attacks,60,17,0.9467,14.3,DoS Hulk
+FP,FP: benign port-8080 traffic that looks like Bot,34,0,1.0,8.1,Bot
+FP,FP: other benign flows,24,0,0.9872,5.7,Bot
+FN,FN: Bot flows that look like benign traffic,74,0,0.0417,17.6,BENIGN
+FN,FN: DoS/DDoS flows that look like benign web requests,40,4,0.0,9.5,BENIGN
+FN,"FN: other attacks (PortScan, web, brute force, infiltration)",19,2,0.0069,4.5,BENIGN

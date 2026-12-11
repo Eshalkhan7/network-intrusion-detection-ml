@@ -1,0 +1,5 @@
+model,port_group,n_test,detected_pct
+decision_tree,other ports,95,91.6
+decision_tree,8080,198,66.7
+random_forest,other ports,95,80.0
+random_forest,8080,198,91.4

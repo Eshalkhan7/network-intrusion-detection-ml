@@ -1,0 +1,6 @@
+p_malicious_of_wrong_predictions,decision_tree,random_forest
+0-0.1,80,5
+0.1-0.4,25,29
+0.4-0.6,37,118
+0.6-0.9,32,108
+0.9-1,247,172

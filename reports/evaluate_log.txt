@@ -1,0 +1,6 @@
+              model  accuracy  precision  recall      f1  false_positive_rate     tn   fp    fn    tp
+              dummy   0.83116    0.00000 0.00000 0.00000              0.00000 314473    0 63882     0
+logistic_regression   0.95741    0.88298 0.86201 0.87237              0.02321 307175 7298  8815 55067
+      decision_tree   0.99889    0.99550 0.99792 0.99671              0.00092 314185  288   133 63749
+      random_forest   0.99886    0.99454 0.99872 0.99663              0.00111 314123  350    82 63800
+Best model (chosen on validation): decision_tree; 421 test errors

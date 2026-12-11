@@ -1,0 +1,15 @@
+source_file,Label,first_pct,median_pct,last_pct,n
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-Patator,2.5,8.5,36.3,5933
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-Patator,36.3,46.5,100.0,3219
+Wednesday-workingHours.pcap_ISCX.csv,DoS slowloris,0.9,7.3,10.0,5385
+Wednesday-workingHours.pcap_ISCX.csv,DoS Slowhttptest,10.0,10.4,10.8,5228
+Wednesday-workingHours.pcap_ISCX.csv,DoS Hulk,10.8,27.7,47.8,172849
+Wednesday-workingHours.pcap_ISCX.csv,DoS GoldenEye,47.8,85.6,100.0,10286
+Wednesday-workingHours.pcap_ISCX.csv,Heartbleed,86.2,86.3,86.3,11
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack - Brute Force,7.4,23.6,36.6,1470
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack - XSS,42.3,46.4,50.5,652
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack - Sql Injection,53.0,53.7,54.8,21
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Infiltration,23.0,35.3,77.9,36
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Bot,12.6,58.8,100.0,1953
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PortScan,0.5,54.9,97.4,90819
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDoS,8.4,46.6,87.5,128016

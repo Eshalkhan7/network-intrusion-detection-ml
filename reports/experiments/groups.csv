@@ -1,0 +1,781 @@
+experiment,seed,model,group_type,group,n,tn,fp,fn,tp
+seeds,42,dummy,label,BENIGN,314473,314473,0,0,0
+seeds,42,dummy,label,Bot,293,0,0,293,0
+seeds,42,dummy,label,DDoS,19203,0,0,19203,0
+seeds,42,dummy,label,DoS GoldenEye,1543,0,0,1543,0
+seeds,42,dummy,label,DoS Hulk,25928,0,0,25928,0
+seeds,42,dummy,label,DoS Slowhttptest,784,0,0,784,0
+seeds,42,dummy,label,DoS slowloris,808,0,0,808,0
+seeds,42,dummy,label,FTP-Patator,890,0,0,890,0
+seeds,42,dummy,label,Heartbleed,1,0,0,1,0
+seeds,42,dummy,label,Infiltration,5,0,0,5,0
+seeds,42,dummy,label,PortScan,13623,0,0,13623,0
+seeds,42,dummy,label,SSH-Patator,483,0,0,483,0
+seeds,42,dummy,label,Web Attack - Brute Force,220,0,0,220,0
+seeds,42,dummy,label,Web Attack - Sql Injection,3,0,0,3,0
+seeds,42,dummy,label,Web Attack - XSS,98,0,0,98,0
+seeds,42,dummy,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13400,0,19203,0
+seeds,42,dummy,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,17140,0,13623,0
+seeds,42,dummy,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25910,0,293,0
+seeds,42,dummy,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75596,0,0,0
+seeds,42,dummy,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,36191,0,5,0
+seeds,42,dummy,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22984,0,321,0
+seeds,42,dummy,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61728,0,1373,0
+seeds,42,dummy,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61524,0,29064,0
+seeds,42,logistic_regression,label,BENIGN,314473,307175,7298,0,0
+seeds,42,logistic_regression,label,Bot,293,0,0,215,78
+seeds,42,logistic_regression,label,DDoS,19203,0,0,2805,16398
+seeds,42,logistic_regression,label,DoS GoldenEye,1543,0,0,258,1285
+seeds,42,logistic_regression,label,DoS Hulk,25928,0,0,2635,23293
+seeds,42,logistic_regression,label,DoS Slowhttptest,784,0,0,185,599
+seeds,42,logistic_regression,label,DoS slowloris,808,0,0,105,703
+seeds,42,logistic_regression,label,FTP-Patator,890,0,0,308,582
+seeds,42,logistic_regression,label,Heartbleed,1,0,0,1,0
+seeds,42,logistic_regression,label,Infiltration,5,0,0,5,0
+seeds,42,logistic_regression,label,PortScan,13623,0,0,1498,12125
+seeds,42,logistic_regression,label,SSH-Patator,483,0,0,479,4
+seeds,42,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+seeds,42,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+seeds,42,logistic_regression,label,Web Attack - XSS,98,0,0,98,0
+seeds,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13242,158,2805,16398
+seeds,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,16930,210,1498,12125
+seeds,42,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25748,162,215,78
+seeds,42,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75052,544,0,0
+seeds,42,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,31207,4984,5,0
+seeds,42,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22855,129,321,0
+seeds,42,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61079,649,787,586
+seeds,42,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61062,462,3184,25880
+seeds,42,decision_tree,label,BENIGN,314473,314185,288,0,0
+seeds,42,decision_tree,label,Bot,293,0,0,74,219
+seeds,42,decision_tree,label,DDoS,19203,0,0,8,19195
+seeds,42,decision_tree,label,DoS GoldenEye,1543,0,0,6,1537
+seeds,42,decision_tree,label,DoS Hulk,25928,0,0,20,25908
+seeds,42,decision_tree,label,DoS Slowhttptest,784,0,0,4,780
+seeds,42,decision_tree,label,DoS slowloris,808,0,0,2,806
+seeds,42,decision_tree,label,FTP-Patator,890,0,0,0,890
+seeds,42,decision_tree,label,Heartbleed,1,0,0,0,1
+seeds,42,decision_tree,label,Infiltration,5,0,0,2,3
+seeds,42,decision_tree,label,PortScan,13623,0,0,9,13614
+seeds,42,decision_tree,label,SSH-Patator,483,0,0,1,482
+seeds,42,decision_tree,label,Web Attack - Brute Force,220,0,0,6,214
+seeds,42,decision_tree,label,Web Attack - Sql Injection,3,0,0,1,2
+seeds,42,decision_tree,label,Web Attack - XSS,98,0,0,0,98
+seeds,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13392,8,8,19195
+seeds,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,17107,33,9,13614
+seeds,42,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25901,9,74,219
+seeds,42,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75580,16,0,0
+seeds,42,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,36009,182,2,3
+seeds,42,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22978,6,7,314
+seeds,42,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61716,12,1,1372
+seeds,42,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61502,22,32,29032
+seeds,42,random_forest,label,BENIGN,314473,314123,350,0,0
+seeds,42,random_forest,label,Bot,293,0,0,36,257
+seeds,42,random_forest,label,DDoS,19203,0,0,7,19196
+seeds,42,random_forest,label,DoS GoldenEye,1543,0,0,6,1537
+seeds,42,random_forest,label,DoS Hulk,25928,0,0,20,25908
+seeds,42,random_forest,label,DoS Slowhttptest,784,0,0,3,781
+seeds,42,random_forest,label,DoS slowloris,808,0,0,1,807
+seeds,42,random_forest,label,FTP-Patator,890,0,0,1,889
+seeds,42,random_forest,label,Heartbleed,1,0,0,0,1
+seeds,42,random_forest,label,Infiltration,5,0,0,0,5
+seeds,42,random_forest,label,PortScan,13623,0,0,1,13622
+seeds,42,random_forest,label,SSH-Patator,483,0,0,3,480
+seeds,42,random_forest,label,Web Attack - Brute Force,220,0,0,1,219
+seeds,42,random_forest,label,Web Attack - Sql Injection,3,0,0,1,2
+seeds,42,random_forest,label,Web Attack - XSS,98,0,0,2,96
+seeds,42,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13375,25,7,19196
+seeds,42,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,17063,77,1,13622
+seeds,42,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25905,5,36,257
+seeds,42,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75579,17,0,0
+seeds,42,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,36017,174,0,5
+seeds,42,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22977,7,4,317
+seeds,42,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61706,22,4,1369
+seeds,42,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61501,23,30,29034
+ablation_packet_length,42,logistic_regression,label,BENIGN,314473,305994,8479,0,0
+ablation_packet_length,42,logistic_regression,label,Bot,293,0,0,215,78
+ablation_packet_length,42,logistic_regression,label,DDoS,19203,0,0,3239,15964
+ablation_packet_length,42,logistic_regression,label,DoS GoldenEye,1543,0,0,634,909
+ablation_packet_length,42,logistic_regression,label,DoS Hulk,25928,0,0,2840,23088
+ablation_packet_length,42,logistic_regression,label,DoS Slowhttptest,784,0,0,201,583
+ablation_packet_length,42,logistic_regression,label,DoS slowloris,808,0,0,369,439
+ablation_packet_length,42,logistic_regression,label,FTP-Patator,890,0,0,890,0
+ablation_packet_length,42,logistic_regression,label,Heartbleed,1,0,0,1,0
+ablation_packet_length,42,logistic_regression,label,Infiltration,5,0,0,5,0
+ablation_packet_length,42,logistic_regression,label,PortScan,13623,0,0,2046,11577
+ablation_packet_length,42,logistic_regression,label,SSH-Patator,483,0,0,479,4
+ablation_packet_length,42,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+ablation_packet_length,42,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+ablation_packet_length,42,logistic_regression,label,Web Attack - XSS,98,0,0,98,0
+ablation_packet_length,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13226,174,3239,15964
+ablation_packet_length,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,16760,380,2046,11577
+ablation_packet_length,42,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25577,333,215,78
+ablation_packet_length,42,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,74690,906,0,0
+ablation_packet_length,42,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,31446,4745,5,0
+ablation_packet_length,42,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22692,292,321,0
+ablation_packet_length,42,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,60920,808,1369,4
+ablation_packet_length,42,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,60683,841,4045,25019
+ablation_packet_length,42,decision_tree,label,BENIGN,314473,314211,262,0,0
+ablation_packet_length,42,decision_tree,label,Bot,293,0,0,88,205
+ablation_packet_length,42,decision_tree,label,DDoS,19203,0,0,6,19197
+ablation_packet_length,42,decision_tree,label,DoS GoldenEye,1543,0,0,12,1531
+ablation_packet_length,42,decision_tree,label,DoS Hulk,25928,0,0,14,25914
+ablation_packet_length,42,decision_tree,label,DoS Slowhttptest,784,0,0,13,771
+ablation_packet_length,42,decision_tree,label,DoS slowloris,808,0,0,6,802
+ablation_packet_length,42,decision_tree,label,FTP-Patator,890,0,0,1,889
+ablation_packet_length,42,decision_tree,label,Heartbleed,1,0,0,0,1
+ablation_packet_length,42,decision_tree,label,Infiltration,5,0,0,2,3
+ablation_packet_length,42,decision_tree,label,PortScan,13623,0,0,62,13561
+ablation_packet_length,42,decision_tree,label,SSH-Patator,483,0,0,4,479
+ablation_packet_length,42,decision_tree,label,Web Attack - Brute Force,220,0,0,5,215
+ablation_packet_length,42,decision_tree,label,Web Attack - Sql Injection,3,0,0,0,3
+ablation_packet_length,42,decision_tree,label,Web Attack - XSS,98,0,0,0,98
+ablation_packet_length,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13392,8,6,19197
+ablation_packet_length,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,17123,17,62,13561
+ablation_packet_length,42,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25902,8,88,205
+ablation_packet_length,42,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75584,12,0,0
+ablation_packet_length,42,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,36020,171,2,3
+ablation_packet_length,42,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22973,11,5,316
+ablation_packet_length,42,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61714,14,5,1368
+ablation_packet_length,42,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61503,21,45,29019
+ablation_packet_length,42,random_forest,label,BENIGN,314473,314115,358,0,0
+ablation_packet_length,42,random_forest,label,Bot,293,0,0,29,264
+ablation_packet_length,42,random_forest,label,DDoS,19203,0,0,6,19197
+ablation_packet_length,42,random_forest,label,DoS GoldenEye,1543,0,0,5,1538
+ablation_packet_length,42,random_forest,label,DoS Hulk,25928,0,0,25,25903
+ablation_packet_length,42,random_forest,label,DoS Slowhttptest,784,0,0,2,782
+ablation_packet_length,42,random_forest,label,DoS slowloris,808,0,0,3,805
+ablation_packet_length,42,random_forest,label,FTP-Patator,890,0,0,0,890
+ablation_packet_length,42,random_forest,label,Heartbleed,1,0,0,0,1
+ablation_packet_length,42,random_forest,label,Infiltration,5,0,0,2,3
+ablation_packet_length,42,random_forest,label,PortScan,13623,0,0,1,13622
+ablation_packet_length,42,random_forest,label,SSH-Patator,483,0,0,1,482
+ablation_packet_length,42,random_forest,label,Web Attack - Brute Force,220,0,0,1,219
+ablation_packet_length,42,random_forest,label,Web Attack - Sql Injection,3,0,0,0,3
+ablation_packet_length,42,random_forest,label,Web Attack - XSS,98,0,0,1,97
+ablation_packet_length,42,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13373,27,6,19197
+ablation_packet_length,42,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,17057,83,1,13622
+ablation_packet_length,42,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25904,6,29,264
+ablation_packet_length,42,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75577,19,0,0
+ablation_packet_length,42,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,36017,174,2,3
+ablation_packet_length,42,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22978,6,2,319
+ablation_packet_length,42,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61709,19,1,1372
+ablation_packet_length,42,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61500,24,35,29029
+ablation_destination_port,42,logistic_regression,label,BENIGN,314473,306648,7825,0,0
+ablation_destination_port,42,logistic_regression,label,Bot,293,0,0,215,78
+ablation_destination_port,42,logistic_regression,label,DDoS,19203,0,0,2933,16270
+ablation_destination_port,42,logistic_regression,label,DoS GoldenEye,1543,0,0,289,1254
+ablation_destination_port,42,logistic_regression,label,DoS Hulk,25928,0,0,2634,23294
+ablation_destination_port,42,logistic_regression,label,DoS Slowhttptest,784,0,0,167,617
+ablation_destination_port,42,logistic_regression,label,DoS slowloris,808,0,0,105,703
+ablation_destination_port,42,logistic_regression,label,FTP-Patator,890,0,0,308,582
+ablation_destination_port,42,logistic_regression,label,Heartbleed,1,0,0,1,0
+ablation_destination_port,42,logistic_regression,label,Infiltration,5,0,0,5,0
+ablation_destination_port,42,logistic_regression,label,PortScan,13623,0,0,235,13388
+ablation_destination_port,42,logistic_regression,label,SSH-Patator,483,0,0,479,4
+ablation_destination_port,42,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+ablation_destination_port,42,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+ablation_destination_port,42,logistic_regression,label,Web Attack - XSS,98,0,0,98,0
+ablation_destination_port,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13242,158,2933,16270
+ablation_destination_port,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,16924,216,235,13388
+ablation_destination_port,42,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25743,167,215,78
+ablation_destination_port,42,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75046,550,0,0
+ablation_destination_port,42,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,30697,5494,5,0
+ablation_destination_port,42,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22853,131,321,0
+ablation_destination_port,42,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61134,594,787,586
+ablation_destination_port,42,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61009,515,3196,25868
+ablation_destination_port,42,decision_tree,label,BENIGN,314473,314169,304,0,0
+ablation_destination_port,42,decision_tree,label,Bot,293,0,0,77,216
+ablation_destination_port,42,decision_tree,label,DDoS,19203,0,0,8,19195
+ablation_destination_port,42,decision_tree,label,DoS GoldenEye,1543,0,0,10,1533
+ablation_destination_port,42,decision_tree,label,DoS Hulk,25928,0,0,22,25906
+ablation_destination_port,42,decision_tree,label,DoS Slowhttptest,784,0,0,26,758
+ablation_destination_port,42,decision_tree,label,DoS slowloris,808,0,0,5,803
+ablation_destination_port,42,decision_tree,label,FTP-Patator,890,0,0,3,887
+ablation_destination_port,42,decision_tree,label,Heartbleed,1,0,0,0,1
+ablation_destination_port,42,decision_tree,label,Infiltration,5,0,0,2,3
+ablation_destination_port,42,decision_tree,label,PortScan,13623,0,0,2,13621
+ablation_destination_port,42,decision_tree,label,SSH-Patator,483,0,0,3,480
+ablation_destination_port,42,decision_tree,label,Web Attack - Brute Force,220,0,0,2,218
+ablation_destination_port,42,decision_tree,label,Web Attack - Sql Injection,3,0,0,0,3
+ablation_destination_port,42,decision_tree,label,Web Attack - XSS,98,0,0,2,96
+ablation_destination_port,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13396,4,8,19195
+ablation_destination_port,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,17120,20,2,13621
+ablation_destination_port,42,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25900,10,77,216
+ablation_destination_port,42,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75581,15,0,0
+ablation_destination_port,42,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,36009,182,2,3
+ablation_destination_port,42,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22974,10,4,317
+ablation_destination_port,42,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61703,25,6,1367
+ablation_destination_port,42,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61486,38,63,29001
+ablation_destination_port,42,random_forest,label,BENIGN,314473,314095,378,0,0
+ablation_destination_port,42,random_forest,label,Bot,293,0,0,33,260
+ablation_destination_port,42,random_forest,label,DDoS,19203,0,0,8,19195
+ablation_destination_port,42,random_forest,label,DoS GoldenEye,1543,0,0,7,1536
+ablation_destination_port,42,random_forest,label,DoS Hulk,25928,0,0,98,25830
+ablation_destination_port,42,random_forest,label,DoS Slowhttptest,784,0,0,5,779
+ablation_destination_port,42,random_forest,label,DoS slowloris,808,0,0,3,805
+ablation_destination_port,42,random_forest,label,FTP-Patator,890,0,0,2,888
+ablation_destination_port,42,random_forest,label,Heartbleed,1,0,0,0,1
+ablation_destination_port,42,random_forest,label,Infiltration,5,0,0,0,5
+ablation_destination_port,42,random_forest,label,PortScan,13623,0,0,2,13621
+ablation_destination_port,42,random_forest,label,SSH-Patator,483,0,0,13,470
+ablation_destination_port,42,random_forest,label,Web Attack - Brute Force,220,0,0,15,205
+ablation_destination_port,42,random_forest,label,Web Attack - Sql Injection,3,0,0,3,0
+ablation_destination_port,42,random_forest,label,Web Attack - XSS,98,0,0,4,94
+ablation_destination_port,42,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32603,13371,29,8,19195
+ablation_destination_port,42,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30763,17057,83,2,13621
+ablation_destination_port,42,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26203,25902,8,33,260
+ablation_destination_port,42,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75596,75576,20,0,0
+ablation_destination_port,42,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36196,36013,178,0,5
+ablation_destination_port,42,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23305,22976,8,22,299
+ablation_destination_port,42,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63101,61712,16,15,1358
+ablation_destination_port,42,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90588,61488,36,113,28951
+seeds,123,dummy,label,BENIGN,314473,314473,0,0,0
+seeds,123,dummy,label,Bot,293,0,0,293,0
+seeds,123,dummy,label,DDoS,19203,0,0,19203,0
+seeds,123,dummy,label,DoS GoldenEye,1543,0,0,1543,0
+seeds,123,dummy,label,DoS Hulk,25928,0,0,25928,0
+seeds,123,dummy,label,DoS Slowhttptest,784,0,0,784,0
+seeds,123,dummy,label,DoS slowloris,808,0,0,808,0
+seeds,123,dummy,label,FTP-Patator,890,0,0,890,0
+seeds,123,dummy,label,Heartbleed,1,0,0,1,0
+seeds,123,dummy,label,Infiltration,5,0,0,5,0
+seeds,123,dummy,label,PortScan,13623,0,0,13623,0
+seeds,123,dummy,label,SSH-Patator,483,0,0,483,0
+seeds,123,dummy,label,Web Attack - Brute Force,220,0,0,220,0
+seeds,123,dummy,label,Web Attack - Sql Injection,3,0,0,3,0
+seeds,123,dummy,label,Web Attack - XSS,98,0,0,98,0
+seeds,123,dummy,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13462,0,19203,0
+seeds,123,dummy,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,17136,0,13623,0
+seeds,123,dummy,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25731,0,293,0
+seeds,123,dummy,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,75414,0,0,0
+seeds,123,dummy,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,36134,0,5,0
+seeds,123,dummy,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23416,0,321,0
+seeds,123,dummy,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61929,0,1373,0
+seeds,123,dummy,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,61251,0,29064,0
+seeds,123,logistic_regression,label,BENIGN,314473,307031,7442,0,0
+seeds,123,logistic_regression,label,Bot,293,0,0,226,67
+seeds,123,logistic_regression,label,DDoS,19203,0,0,2897,16306
+seeds,123,logistic_regression,label,DoS GoldenEye,1543,0,0,275,1268
+seeds,123,logistic_regression,label,DoS Hulk,25928,0,0,2809,23119
+seeds,123,logistic_regression,label,DoS Slowhttptest,784,0,0,170,614
+seeds,123,logistic_regression,label,DoS slowloris,808,0,0,104,704
+seeds,123,logistic_regression,label,FTP-Patator,890,0,0,296,594
+seeds,123,logistic_regression,label,Heartbleed,1,0,0,0,1
+seeds,123,logistic_regression,label,Infiltration,5,0,0,4,1
+seeds,123,logistic_regression,label,PortScan,13623,0,0,1542,12081
+seeds,123,logistic_regression,label,SSH-Patator,483,0,0,476,7
+seeds,123,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+seeds,123,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+seeds,123,logistic_regression,label,Web Attack - XSS,98,0,0,98,0
+seeds,123,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13319,143,2897,16306
+seeds,123,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,16930,206,1542,12081
+seeds,123,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25554,177,226,67
+seeds,123,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,74864,550,0,0
+seeds,123,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,31120,5014,4,1
+seeds,123,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23220,196,321,0
+seeds,123,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61284,645,772,601
+seeds,123,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,60740,511,3358,25706
+seeds,123,decision_tree,label,BENIGN,314473,314231,242,0,0
+seeds,123,decision_tree,label,Bot,293,0,0,71,222
+seeds,123,decision_tree,label,DDoS,19203,0,0,6,19197
+seeds,123,decision_tree,label,DoS GoldenEye,1543,0,0,2,1541
+seeds,123,decision_tree,label,DoS Hulk,25928,0,0,13,25915
+seeds,123,decision_tree,label,DoS Slowhttptest,784,0,0,3,781
+seeds,123,decision_tree,label,DoS slowloris,808,0,0,7,801
+seeds,123,decision_tree,label,FTP-Patator,890,0,0,1,889
+seeds,123,decision_tree,label,Heartbleed,1,0,0,0,1
+seeds,123,decision_tree,label,Infiltration,5,0,0,2,3
+seeds,123,decision_tree,label,PortScan,13623,0,0,6,13617
+seeds,123,decision_tree,label,SSH-Patator,483,0,0,0,483
+seeds,123,decision_tree,label,Web Attack - Brute Force,220,0,0,5,215
+seeds,123,decision_tree,label,Web Attack - Sql Injection,3,0,0,1,2
+seeds,123,decision_tree,label,Web Attack - XSS,98,0,0,3,95
+seeds,123,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13448,14,6,19197
+seeds,123,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,17114,22,6,13617
+seeds,123,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25722,9,71,222
+seeds,123,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,75402,12,0,0
+seeds,123,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,35989,145,2,3
+seeds,123,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23409,7,9,312
+seeds,123,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61911,18,1,1372
+seeds,123,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,61236,15,25,29039
+seeds,123,random_forest,label,BENIGN,314473,314176,297,0,0
+seeds,123,random_forest,label,Bot,293,0,0,40,253
+seeds,123,random_forest,label,DDoS,19203,0,0,6,19197
+seeds,123,random_forest,label,DoS GoldenEye,1543,0,0,2,1541
+seeds,123,random_forest,label,DoS Hulk,25928,0,0,37,25891
+seeds,123,random_forest,label,DoS Slowhttptest,784,0,0,2,782
+seeds,123,random_forest,label,DoS slowloris,808,0,0,5,803
+seeds,123,random_forest,label,FTP-Patator,890,0,0,2,888
+seeds,123,random_forest,label,Heartbleed,1,0,0,0,1
+seeds,123,random_forest,label,Infiltration,5,0,0,1,4
+seeds,123,random_forest,label,PortScan,13623,0,0,2,13621
+seeds,123,random_forest,label,SSH-Patator,483,0,0,1,482
+seeds,123,random_forest,label,Web Attack - Brute Force,220,0,0,1,219
+seeds,123,random_forest,label,Web Attack - Sql Injection,3,0,0,1,2
+seeds,123,random_forest,label,Web Attack - XSS,98,0,0,8,90
+seeds,123,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13434,28,6,19197
+seeds,123,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,17074,62,2,13621
+seeds,123,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25725,6,40,253
+seeds,123,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,75397,17,0,0
+seeds,123,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,35987,147,1,4
+seeds,123,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23413,3,10,311
+seeds,123,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61910,19,3,1370
+seeds,123,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,61236,15,46,29018
+ablation_packet_length,123,logistic_regression,label,BENIGN,314473,306134,8339,0,0
+ablation_packet_length,123,logistic_regression,label,Bot,293,0,0,226,67
+ablation_packet_length,123,logistic_regression,label,DDoS,19203,0,0,3576,15627
+ablation_packet_length,123,logistic_regression,label,DoS GoldenEye,1543,0,0,665,878
+ablation_packet_length,123,logistic_regression,label,DoS Hulk,25928,0,0,2953,22975
+ablation_packet_length,123,logistic_regression,label,DoS Slowhttptest,784,0,0,189,595
+ablation_packet_length,123,logistic_regression,label,DoS slowloris,808,0,0,369,439
+ablation_packet_length,123,logistic_regression,label,FTP-Patator,890,0,0,890,0
+ablation_packet_length,123,logistic_regression,label,Heartbleed,1,0,0,1,0
+ablation_packet_length,123,logistic_regression,label,Infiltration,5,0,0,5,0
+ablation_packet_length,123,logistic_regression,label,PortScan,13623,0,0,2032,11591
+ablation_packet_length,123,logistic_regression,label,SSH-Patator,483,0,0,478,5
+ablation_packet_length,123,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+ablation_packet_length,123,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+ablation_packet_length,123,logistic_regression,label,Web Attack - XSS,98,0,0,98,0
+ablation_packet_length,123,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13279,183,3576,15627
+ablation_packet_length,123,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,16811,325,2032,11591
+ablation_packet_length,123,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25404,327,226,67
+ablation_packet_length,123,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,74545,869,0,0
+ablation_packet_length,123,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,31401,4733,5,0
+ablation_packet_length,123,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23076,340,321,0
+ablation_packet_length,123,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61157,772,1368,5
+ablation_packet_length,123,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,60461,790,4177,24887
+ablation_packet_length,123,decision_tree,label,BENIGN,314473,314251,222,0,0
+ablation_packet_length,123,decision_tree,label,Bot,293,0,0,58,235
+ablation_packet_length,123,decision_tree,label,DDoS,19203,0,0,4,19199
+ablation_packet_length,123,decision_tree,label,DoS GoldenEye,1543,0,0,2,1541
+ablation_packet_length,123,decision_tree,label,DoS Hulk,25928,0,0,13,25915
+ablation_packet_length,123,decision_tree,label,DoS Slowhttptest,784,0,0,6,778
+ablation_packet_length,123,decision_tree,label,DoS slowloris,808,0,0,6,802
+ablation_packet_length,123,decision_tree,label,FTP-Patator,890,0,0,2,888
+ablation_packet_length,123,decision_tree,label,Heartbleed,1,0,0,0,1
+ablation_packet_length,123,decision_tree,label,Infiltration,5,0,0,2,3
+ablation_packet_length,123,decision_tree,label,PortScan,13623,0,0,72,13551
+ablation_packet_length,123,decision_tree,label,SSH-Patator,483,0,0,1,482
+ablation_packet_length,123,decision_tree,label,Web Attack - Brute Force,220,0,0,0,220
+ablation_packet_length,123,decision_tree,label,Web Attack - Sql Injection,3,0,0,0,3
+ablation_packet_length,123,decision_tree,label,Web Attack - XSS,98,0,0,3,95
+ablation_packet_length,123,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13454,8,4,19199
+ablation_packet_length,123,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,17121,15,72,13551
+ablation_packet_length,123,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25727,4,58,235
+ablation_packet_length,123,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,75398,16,0,0
+ablation_packet_length,123,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,35991,143,2,3
+ablation_packet_length,123,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23408,8,3,318
+ablation_packet_length,123,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61917,12,3,1370
+ablation_packet_length,123,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,61235,16,27,29037
+ablation_packet_length,123,random_forest,label,BENIGN,314473,314173,300,0,0
+ablation_packet_length,123,random_forest,label,Bot,293,0,0,37,256
+ablation_packet_length,123,random_forest,label,DDoS,19203,0,0,6,19197
+ablation_packet_length,123,random_forest,label,DoS GoldenEye,1543,0,0,0,1543
+ablation_packet_length,123,random_forest,label,DoS Hulk,25928,0,0,26,25902
+ablation_packet_length,123,random_forest,label,DoS Slowhttptest,784,0,0,2,782
+ablation_packet_length,123,random_forest,label,DoS slowloris,808,0,0,6,802
+ablation_packet_length,123,random_forest,label,FTP-Patator,890,0,0,2,888
+ablation_packet_length,123,random_forest,label,Heartbleed,1,0,0,0,1
+ablation_packet_length,123,random_forest,label,Infiltration,5,0,0,4,1
+ablation_packet_length,123,random_forest,label,PortScan,13623,0,0,2,13621
+ablation_packet_length,123,random_forest,label,SSH-Patator,483,0,0,1,482
+ablation_packet_length,123,random_forest,label,Web Attack - Brute Force,220,0,0,1,219
+ablation_packet_length,123,random_forest,label,Web Attack - Sql Injection,3,0,0,1,2
+ablation_packet_length,123,random_forest,label,Web Attack - XSS,98,0,0,5,93
+ablation_packet_length,123,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13432,30,6,19197
+ablation_packet_length,123,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,17075,61,2,13621
+ablation_packet_length,123,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25724,7,37,256
+ablation_packet_length,123,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,75397,17,0,0
+ablation_packet_length,123,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,35987,147,4,1
+ablation_packet_length,123,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23412,4,7,314
+ablation_packet_length,123,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61909,20,3,1370
+ablation_packet_length,123,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,61237,14,34,29030
+ablation_destination_port,123,logistic_regression,label,BENIGN,314473,306608,7865,0,0
+ablation_destination_port,123,logistic_regression,label,Bot,293,0,0,226,67
+ablation_destination_port,123,logistic_regression,label,DDoS,19203,0,0,3010,16193
+ablation_destination_port,123,logistic_regression,label,DoS GoldenEye,1543,0,0,241,1302
+ablation_destination_port,123,logistic_regression,label,DoS Hulk,25928,0,0,2806,23122
+ablation_destination_port,123,logistic_regression,label,DoS Slowhttptest,784,0,0,182,602
+ablation_destination_port,123,logistic_regression,label,DoS slowloris,808,0,0,104,704
+ablation_destination_port,123,logistic_regression,label,FTP-Patator,890,0,0,296,594
+ablation_destination_port,123,logistic_regression,label,Heartbleed,1,0,0,0,1
+ablation_destination_port,123,logistic_regression,label,Infiltration,5,0,0,5,0
+ablation_destination_port,123,logistic_regression,label,PortScan,13623,0,0,243,13380
+ablation_destination_port,123,logistic_regression,label,SSH-Patator,483,0,0,476,7
+ablation_destination_port,123,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+ablation_destination_port,123,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+ablation_destination_port,123,logistic_regression,label,Web Attack - XSS,98,0,0,98,0
+ablation_destination_port,123,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13318,144,3010,16193
+ablation_destination_port,123,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,16945,191,243,13380
+ablation_destination_port,123,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25546,185,226,67
+ablation_destination_port,123,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,74859,555,0,0
+ablation_destination_port,123,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,30619,5515,5,0
+ablation_destination_port,123,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23219,197,321,0
+ablation_destination_port,123,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61343,586,772,601
+ablation_destination_port,123,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,60759,492,3333,25731
+ablation_destination_port,123,decision_tree,label,BENIGN,314473,314188,285,0,0
+ablation_destination_port,123,decision_tree,label,Bot,293,0,0,58,235
+ablation_destination_port,123,decision_tree,label,DDoS,19203,0,0,8,19195
+ablation_destination_port,123,decision_tree,label,DoS GoldenEye,1543,0,0,3,1540
+ablation_destination_port,123,decision_tree,label,DoS Hulk,25928,0,0,28,25900
+ablation_destination_port,123,decision_tree,label,DoS Slowhttptest,784,0,0,32,752
+ablation_destination_port,123,decision_tree,label,DoS slowloris,808,0,0,8,800
+ablation_destination_port,123,decision_tree,label,FTP-Patator,890,0,0,5,885
+ablation_destination_port,123,decision_tree,label,Heartbleed,1,0,0,0,1
+ablation_destination_port,123,decision_tree,label,Infiltration,5,0,0,3,2
+ablation_destination_port,123,decision_tree,label,PortScan,13623,0,0,5,13618
+ablation_destination_port,123,decision_tree,label,SSH-Patator,483,0,0,1,482
+ablation_destination_port,123,decision_tree,label,Web Attack - Brute Force,220,0,0,1,219
+ablation_destination_port,123,decision_tree,label,Web Attack - Sql Injection,3,0,0,1,2
+ablation_destination_port,123,decision_tree,label,Web Attack - XSS,98,0,0,3,95
+ablation_destination_port,123,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13450,12,8,19195
+ablation_destination_port,123,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,17110,26,5,13618
+ablation_destination_port,123,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25720,11,58,235
+ablation_destination_port,123,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,75399,15,0,0
+ablation_destination_port,123,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,35984,150,3,2
+ablation_destination_port,123,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23403,13,5,316
+ablation_destination_port,123,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61906,23,6,1367
+ablation_destination_port,123,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,61216,35,71,28993
+ablation_destination_port,123,random_forest,label,BENIGN,314473,314128,345,0,0
+ablation_destination_port,123,random_forest,label,Bot,293,0,0,42,251
+ablation_destination_port,123,random_forest,label,DDoS,19203,0,0,8,19195
+ablation_destination_port,123,random_forest,label,DoS GoldenEye,1543,0,0,3,1540
+ablation_destination_port,123,random_forest,label,DoS Hulk,25928,0,0,91,25837
+ablation_destination_port,123,random_forest,label,DoS Slowhttptest,784,0,0,2,782
+ablation_destination_port,123,random_forest,label,DoS slowloris,808,0,0,6,802
+ablation_destination_port,123,random_forest,label,FTP-Patator,890,0,0,4,886
+ablation_destination_port,123,random_forest,label,Heartbleed,1,0,0,0,1
+ablation_destination_port,123,random_forest,label,Infiltration,5,0,0,1,4
+ablation_destination_port,123,random_forest,label,PortScan,13623,0,0,4,13619
+ablation_destination_port,123,random_forest,label,SSH-Patator,483,0,0,14,469
+ablation_destination_port,123,random_forest,label,Web Attack - Brute Force,220,0,0,22,198
+ablation_destination_port,123,random_forest,label,Web Attack - Sql Injection,3,0,0,1,2
+ablation_destination_port,123,random_forest,label,Web Attack - XSS,98,0,0,9,89
+ablation_destination_port,123,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32665,13430,32,8,19195
+ablation_destination_port,123,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30759,17068,68,4,13619
+ablation_destination_port,123,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26024,25722,9,42,251
+ablation_destination_port,123,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75414,75392,22,0,0
+ablation_destination_port,123,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36139,35981,153,1,4
+ablation_destination_port,123,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23737,23407,9,32,289
+ablation_destination_port,123,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63302,61909,20,18,1355
+ablation_destination_port,123,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90315,61219,32,102,28962
+seeds,2026,dummy,label,BENIGN,314473,314473,0,0,0
+seeds,2026,dummy,label,Bot,293,0,0,293,0
+seeds,2026,dummy,label,DDoS,19203,0,0,19203,0
+seeds,2026,dummy,label,DoS GoldenEye,1543,0,0,1543,0
+seeds,2026,dummy,label,DoS Hulk,25928,0,0,25928,0
+seeds,2026,dummy,label,DoS Slowhttptest,784,0,0,784,0
+seeds,2026,dummy,label,DoS slowloris,808,0,0,808,0
+seeds,2026,dummy,label,FTP-Patator,890,0,0,890,0
+seeds,2026,dummy,label,Heartbleed,1,0,0,1,0
+seeds,2026,dummy,label,Infiltration,5,0,0,5,0
+seeds,2026,dummy,label,PortScan,13623,0,0,13623,0
+seeds,2026,dummy,label,SSH-Patator,483,0,0,483,0
+seeds,2026,dummy,label,Web Attack - Brute Force,220,0,0,220,0
+seeds,2026,dummy,label,Web Attack - Sql Injection,3,0,0,3,0
+seeds,2026,dummy,label,Web Attack - XSS,98,0,0,98,0
+seeds,2026,dummy,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13413,0,19203,0
+seeds,2026,dummy,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,17201,0,13623,0
+seeds,2026,dummy,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25746,0,293,0
+seeds,2026,dummy,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75610,0,0,0
+seeds,2026,dummy,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,36611,0,5,0
+seeds,2026,dummy,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,23163,0,321,0
+seeds,2026,dummy,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,61586,0,1373,0
+seeds,2026,dummy,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,61143,0,29064,0
+seeds,2026,logistic_regression,label,BENIGN,314473,307101,7372,0,0
+seeds,2026,logistic_regression,label,Bot,293,0,0,209,84
+seeds,2026,logistic_regression,label,DDoS,19203,0,0,2824,16379
+seeds,2026,logistic_regression,label,DoS GoldenEye,1543,0,0,243,1300
+seeds,2026,logistic_regression,label,DoS Hulk,25928,0,0,2730,23198
+seeds,2026,logistic_regression,label,DoS Slowhttptest,784,0,0,186,598
+seeds,2026,logistic_regression,label,DoS slowloris,808,0,0,88,720
+seeds,2026,logistic_regression,label,FTP-Patator,890,0,0,297,593
+seeds,2026,logistic_regression,label,Heartbleed,1,0,0,1,0
+seeds,2026,logistic_regression,label,Infiltration,5,0,0,5,0
+seeds,2026,logistic_regression,label,PortScan,13623,0,0,1501,12122
+seeds,2026,logistic_regression,label,SSH-Patator,483,0,0,478,5
+seeds,2026,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+seeds,2026,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+seeds,2026,logistic_regression,label,Web Attack - XSS,98,0,0,97,1
+seeds,2026,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13270,143,2824,16379
+seeds,2026,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,16974,227,1501,12122
+seeds,2026,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25546,200,209,84
+seeds,2026,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75042,568,0,0
+seeds,2026,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,31609,5002,5,0
+seeds,2026,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,22982,181,320,1
+seeds,2026,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,60964,622,775,598
+seeds,2026,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,60714,429,3248,25816
+seeds,2026,decision_tree,label,BENIGN,314473,314196,277,0,0
+seeds,2026,decision_tree,label,Bot,293,0,0,59,234
+seeds,2026,decision_tree,label,DDoS,19203,0,0,7,19196
+seeds,2026,decision_tree,label,DoS GoldenEye,1543,0,0,3,1540
+seeds,2026,decision_tree,label,DoS Hulk,25928,0,0,29,25899
+seeds,2026,decision_tree,label,DoS Slowhttptest,784,0,0,10,774
+seeds,2026,decision_tree,label,DoS slowloris,808,0,0,3,805
+seeds,2026,decision_tree,label,FTP-Patator,890,0,0,2,888
+seeds,2026,decision_tree,label,Heartbleed,1,0,0,0,1
+seeds,2026,decision_tree,label,Infiltration,5,0,0,2,3
+seeds,2026,decision_tree,label,PortScan,13623,0,0,14,13609
+seeds,2026,decision_tree,label,SSH-Patator,483,0,0,0,483
+seeds,2026,decision_tree,label,Web Attack - Brute Force,220,0,0,5,215
+seeds,2026,decision_tree,label,Web Attack - Sql Injection,3,0,0,2,1
+seeds,2026,decision_tree,label,Web Attack - XSS,98,0,0,3,95
+seeds,2026,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13402,11,7,19196
+seeds,2026,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,17168,33,14,13609
+seeds,2026,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25742,4,59,234
+seeds,2026,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75579,31,0,0
+seeds,2026,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,36451,160,2,3
+seeds,2026,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,23154,9,10,311
+seeds,2026,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,61573,13,2,1371
+seeds,2026,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,61127,16,45,29019
+seeds,2026,random_forest,label,BENIGN,314473,314116,357,0,0
+seeds,2026,random_forest,label,Bot,293,0,0,46,247
+seeds,2026,random_forest,label,DDoS,19203,0,0,7,19196
+seeds,2026,random_forest,label,DoS GoldenEye,1543,0,0,1,1542
+seeds,2026,random_forest,label,DoS Hulk,25928,0,0,26,25902
+seeds,2026,random_forest,label,DoS Slowhttptest,784,0,0,4,780
+seeds,2026,random_forest,label,DoS slowloris,808,0,0,0,808
+seeds,2026,random_forest,label,FTP-Patator,890,0,0,2,888
+seeds,2026,random_forest,label,Heartbleed,1,0,0,0,1
+seeds,2026,random_forest,label,Infiltration,5,0,0,1,4
+seeds,2026,random_forest,label,PortScan,13623,0,0,3,13620
+seeds,2026,random_forest,label,SSH-Patator,483,0,0,0,483
+seeds,2026,random_forest,label,Web Attack - Brute Force,220,0,0,4,216
+seeds,2026,random_forest,label,Web Attack - Sql Injection,3,0,0,1,2
+seeds,2026,random_forest,label,Web Attack - XSS,98,0,0,6,92
+seeds,2026,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13396,17,7,19196
+seeds,2026,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,17122,79,3,13620
+seeds,2026,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25743,3,46,247
+seeds,2026,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75577,33,0,0
+seeds,2026,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,36451,160,1,4
+seeds,2026,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,23153,10,11,310
+seeds,2026,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,61562,24,2,1371
+seeds,2026,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,61112,31,31,29033
+ablation_packet_length,2026,logistic_regression,label,BENIGN,314473,305944,8529,0,0
+ablation_packet_length,2026,logistic_regression,label,Bot,293,0,0,210,83
+ablation_packet_length,2026,logistic_regression,label,DDoS,19203,0,0,3450,15753
+ablation_packet_length,2026,logistic_regression,label,DoS GoldenEye,1543,0,0,1099,444
+ablation_packet_length,2026,logistic_regression,label,DoS Hulk,25928,0,0,3006,22922
+ablation_packet_length,2026,logistic_regression,label,DoS Slowhttptest,784,0,0,185,599
+ablation_packet_length,2026,logistic_regression,label,DoS slowloris,808,0,0,343,465
+ablation_packet_length,2026,logistic_regression,label,FTP-Patator,890,0,0,890,0
+ablation_packet_length,2026,logistic_regression,label,Heartbleed,1,0,0,1,0
+ablation_packet_length,2026,logistic_regression,label,Infiltration,5,0,0,5,0
+ablation_packet_length,2026,logistic_regression,label,PortScan,13623,0,0,2054,11569
+ablation_packet_length,2026,logistic_regression,label,SSH-Patator,483,0,0,481,2
+ablation_packet_length,2026,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+ablation_packet_length,2026,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+ablation_packet_length,2026,logistic_regression,label,Web Attack - XSS,98,0,0,98,0
+ablation_packet_length,2026,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13227,186,3450,15753
+ablation_packet_length,2026,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,16805,396,2054,11569
+ablation_packet_length,2026,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25385,361,210,83
+ablation_packet_length,2026,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,74707,903,0,0
+ablation_packet_length,2026,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,31854,4757,5,0
+ablation_packet_length,2026,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,22842,321,321,0
+ablation_packet_length,2026,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,60787,799,1371,2
+ablation_packet_length,2026,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,60337,806,4634,24430
+ablation_packet_length,2026,decision_tree,label,BENIGN,314473,314204,269,0,0
+ablation_packet_length,2026,decision_tree,label,Bot,293,0,0,58,235
+ablation_packet_length,2026,decision_tree,label,DDoS,19203,0,0,3,19200
+ablation_packet_length,2026,decision_tree,label,DoS GoldenEye,1543,0,0,6,1537
+ablation_packet_length,2026,decision_tree,label,DoS Hulk,25928,0,0,18,25910
+ablation_packet_length,2026,decision_tree,label,DoS Slowhttptest,784,0,0,5,779
+ablation_packet_length,2026,decision_tree,label,DoS slowloris,808,0,0,1,807
+ablation_packet_length,2026,decision_tree,label,FTP-Patator,890,0,0,1,889
+ablation_packet_length,2026,decision_tree,label,Heartbleed,1,0,0,0,1
+ablation_packet_length,2026,decision_tree,label,Infiltration,5,0,0,3,2
+ablation_packet_length,2026,decision_tree,label,PortScan,13623,0,0,63,13560
+ablation_packet_length,2026,decision_tree,label,SSH-Patator,483,0,0,2,481
+ablation_packet_length,2026,decision_tree,label,Web Attack - Brute Force,220,0,0,9,211
+ablation_packet_length,2026,decision_tree,label,Web Attack - Sql Injection,3,0,0,1,2
+ablation_packet_length,2026,decision_tree,label,Web Attack - XSS,98,0,0,5,93
+ablation_packet_length,2026,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13403,10,3,19200
+ablation_packet_length,2026,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,17163,38,63,13560
+ablation_packet_length,2026,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25741,5,58,235
+ablation_packet_length,2026,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75592,18,0,0
+ablation_packet_length,2026,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,36451,160,3,2
+ablation_packet_length,2026,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,23152,11,15,306
+ablation_packet_length,2026,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,61573,13,3,1370
+ablation_packet_length,2026,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,61129,14,30,29034
+ablation_packet_length,2026,random_forest,label,BENIGN,314473,314141,332,0,0
+ablation_packet_length,2026,random_forest,label,Bot,293,0,0,46,247
+ablation_packet_length,2026,random_forest,label,DDoS,19203,0,0,4,19199
+ablation_packet_length,2026,random_forest,label,DoS GoldenEye,1543,0,0,0,1543
+ablation_packet_length,2026,random_forest,label,DoS Hulk,25928,0,0,30,25898
+ablation_packet_length,2026,random_forest,label,DoS Slowhttptest,784,0,0,4,780
+ablation_packet_length,2026,random_forest,label,DoS slowloris,808,0,0,0,808
+ablation_packet_length,2026,random_forest,label,FTP-Patator,890,0,0,2,888
+ablation_packet_length,2026,random_forest,label,Heartbleed,1,0,0,0,1
+ablation_packet_length,2026,random_forest,label,Infiltration,5,0,0,3,2
+ablation_packet_length,2026,random_forest,label,PortScan,13623,0,0,4,13619
+ablation_packet_length,2026,random_forest,label,SSH-Patator,483,0,0,2,481
+ablation_packet_length,2026,random_forest,label,Web Attack - Brute Force,220,0,0,3,217
+ablation_packet_length,2026,random_forest,label,Web Attack - Sql Injection,3,0,0,0,3
+ablation_packet_length,2026,random_forest,label,Web Attack - XSS,98,0,0,7,91
+ablation_packet_length,2026,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13397,16,4,19199
+ablation_packet_length,2026,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,17125,76,4,13619
+ablation_packet_length,2026,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25744,2,46,247
+ablation_packet_length,2026,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75582,28,0,0
+ablation_packet_length,2026,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,36453,158,3,2
+ablation_packet_length,2026,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,23156,7,10,311
+ablation_packet_length,2026,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,61566,20,4,1369
+ablation_packet_length,2026,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,61118,25,34,29030
+ablation_destination_port,2026,logistic_regression,label,BENIGN,314473,306762,7711,0,0
+ablation_destination_port,2026,logistic_regression,label,Bot,293,0,0,209,84
+ablation_destination_port,2026,logistic_regression,label,DDoS,19203,0,0,2875,16328
+ablation_destination_port,2026,logistic_regression,label,DoS GoldenEye,1543,0,0,238,1305
+ablation_destination_port,2026,logistic_regression,label,DoS Hulk,25928,0,0,2755,23173
+ablation_destination_port,2026,logistic_regression,label,DoS Slowhttptest,784,0,0,172,612
+ablation_destination_port,2026,logistic_regression,label,DoS slowloris,808,0,0,87,721
+ablation_destination_port,2026,logistic_regression,label,FTP-Patator,890,0,0,299,591
+ablation_destination_port,2026,logistic_regression,label,Heartbleed,1,0,0,1,0
+ablation_destination_port,2026,logistic_regression,label,Infiltration,5,0,0,5,0
+ablation_destination_port,2026,logistic_regression,label,PortScan,13623,0,0,243,13380
+ablation_destination_port,2026,logistic_regression,label,SSH-Patator,483,0,0,478,5
+ablation_destination_port,2026,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+ablation_destination_port,2026,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+ablation_destination_port,2026,logistic_regression,label,Web Attack - XSS,98,0,0,97,1
+ablation_destination_port,2026,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13273,140,2875,16328
+ablation_destination_port,2026,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,16983,218,243,13380
+ablation_destination_port,2026,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25552,194,209,84
+ablation_destination_port,2026,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75031,579,0,0
+ablation_destination_port,2026,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,31166,5445,5,0
+ablation_destination_port,2026,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,22979,184,320,1
+ablation_destination_port,2026,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,61052,534,777,596
+ablation_destination_port,2026,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,60726,417,3253,25811
+ablation_destination_port,2026,decision_tree,label,BENIGN,314473,314163,310,0,0
+ablation_destination_port,2026,decision_tree,label,Bot,293,0,0,58,235
+ablation_destination_port,2026,decision_tree,label,DDoS,19203,0,0,10,19193
+ablation_destination_port,2026,decision_tree,label,DoS GoldenEye,1543,0,0,5,1538
+ablation_destination_port,2026,decision_tree,label,DoS Hulk,25928,0,0,20,25908
+ablation_destination_port,2026,decision_tree,label,DoS Slowhttptest,784,0,0,31,753
+ablation_destination_port,2026,decision_tree,label,DoS slowloris,808,0,0,1,807
+ablation_destination_port,2026,decision_tree,label,FTP-Patator,890,0,0,4,886
+ablation_destination_port,2026,decision_tree,label,Heartbleed,1,0,0,0,1
+ablation_destination_port,2026,decision_tree,label,Infiltration,5,0,0,2,3
+ablation_destination_port,2026,decision_tree,label,PortScan,13623,0,0,3,13620
+ablation_destination_port,2026,decision_tree,label,SSH-Patator,483,0,0,2,481
+ablation_destination_port,2026,decision_tree,label,Web Attack - Brute Force,220,0,0,4,216
+ablation_destination_port,2026,decision_tree,label,Web Attack - Sql Injection,3,0,0,0,3
+ablation_destination_port,2026,decision_tree,label,Web Attack - XSS,98,0,0,5,93
+ablation_destination_port,2026,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13402,11,10,19193
+ablation_destination_port,2026,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,17159,42,3,13620
+ablation_destination_port,2026,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25741,5,58,235
+ablation_destination_port,2026,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75579,31,0,0
+ablation_destination_port,2026,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,36450,161,2,3
+ablation_destination_port,2026,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,23150,13,9,312
+ablation_destination_port,2026,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,61560,26,6,1367
+ablation_destination_port,2026,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,61122,21,57,29007
+ablation_destination_port,2026,random_forest,label,BENIGN,314473,314145,328,0,0
+ablation_destination_port,2026,random_forest,label,Bot,293,0,0,39,254
+ablation_destination_port,2026,random_forest,label,DDoS,19203,0,0,9,19194
+ablation_destination_port,2026,random_forest,label,DoS GoldenEye,1543,0,0,2,1541
+ablation_destination_port,2026,random_forest,label,DoS Hulk,25928,0,0,110,25818
+ablation_destination_port,2026,random_forest,label,DoS Slowhttptest,784,0,0,6,778
+ablation_destination_port,2026,random_forest,label,DoS slowloris,808,0,0,0,808
+ablation_destination_port,2026,random_forest,label,FTP-Patator,890,0,0,5,885
+ablation_destination_port,2026,random_forest,label,Heartbleed,1,0,0,0,1
+ablation_destination_port,2026,random_forest,label,Infiltration,5,0,0,1,4
+ablation_destination_port,2026,random_forest,label,PortScan,13623,0,0,3,13620
+ablation_destination_port,2026,random_forest,label,SSH-Patator,483,0,0,25,458
+ablation_destination_port,2026,random_forest,label,Web Attack - Brute Force,220,0,0,14,206
+ablation_destination_port,2026,random_forest,label,Web Attack - Sql Injection,3,0,0,3,0
+ablation_destination_port,2026,random_forest,label,Web Attack - XSS,98,0,0,8,90
+ablation_destination_port,2026,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32616,13394,19,9,19194
+ablation_destination_port,2026,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30824,17126,75,3,13620
+ablation_destination_port,2026,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,26039,25740,6,39,254
+ablation_destination_port,2026,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75610,75592,18,0,0
+ablation_destination_port,2026,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36616,36452,159,1,4
+ablation_destination_port,2026,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23484,23153,10,25,296
+ablation_destination_port,2026,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,62959,61569,17,30,1343
+ablation_destination_port,2026,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90207,61119,24,118,28946
+leakage_time_block,42,logistic_regression,label,BENIGN,314468,311742,2726,0,0
+leakage_time_block,42,logistic_regression,label,Bot,292,0,0,0,292
+leakage_time_block,42,logistic_regression,label,DDoS,19202,0,0,4532,14670
+leakage_time_block,42,logistic_regression,label,DoS GoldenEye,1542,0,0,276,1266
+leakage_time_block,42,logistic_regression,label,DoS Hulk,25927,0,0,12398,13529
+leakage_time_block,42,logistic_regression,label,DoS Slowhttptest,784,0,0,98,686
+leakage_time_block,42,logistic_regression,label,DoS slowloris,807,0,0,331,476
+leakage_time_block,42,logistic_regression,label,FTP-Patator,889,0,0,223,666
+leakage_time_block,42,logistic_regression,label,Heartbleed,1,0,0,0,1
+leakage_time_block,42,logistic_regression,label,Infiltration,5,0,0,4,1
+leakage_time_block,42,logistic_regression,label,PortScan,13622,0,0,1654,11968
+leakage_time_block,42,logistic_regression,label,SSH-Patator,482,0,0,470,12
+leakage_time_block,42,logistic_regression,label,Web Attack - Brute Force,220,0,0,220,0
+leakage_time_block,42,logistic_regression,label,Web Attack - Sql Injection,3,0,0,3,0
+leakage_time_block,42,logistic_regression,label,Web Attack - XSS,97,0,0,97,0
+leakage_time_block,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32664,13178,284,4532,14670
+leakage_time_block,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30823,17005,196,1654,11968
+leakage_time_block,42,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,25955,25466,197,0,292
+leakage_time_block,42,logistic_regression,source_file,Monday-WorkingHours.pcap_ISCX.csv,75447,74975,472,0,0
+leakage_time_block,42,logistic_regression,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36368,36116,247,4,1
+leakage_time_block,42,logistic_regression,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23437,22938,179,320,0
+leakage_time_block,42,logistic_regression,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63266,61078,817,693,678
+leakage_time_block,42,logistic_regression,source_file,Wednesday-workingHours.pcap_ISCX.csv,90381,60986,334,13103,15958
+leakage_time_block,42,decision_tree,label,BENIGN,314468,314337,131,0,0
+leakage_time_block,42,decision_tree,label,Bot,292,0,0,292,0
+leakage_time_block,42,decision_tree,label,DDoS,19202,0,0,53,19149
+leakage_time_block,42,decision_tree,label,DoS GoldenEye,1542,0,0,4,1538
+leakage_time_block,42,decision_tree,label,DoS Hulk,25927,0,0,848,25079
+leakage_time_block,42,decision_tree,label,DoS Slowhttptest,784,0,0,29,755
+leakage_time_block,42,decision_tree,label,DoS slowloris,807,0,0,95,712
+leakage_time_block,42,decision_tree,label,FTP-Patator,889,0,0,0,889
+leakage_time_block,42,decision_tree,label,Heartbleed,1,0,0,0,1
+leakage_time_block,42,decision_tree,label,Infiltration,5,0,0,5,0
+leakage_time_block,42,decision_tree,label,PortScan,13622,0,0,66,13556
+leakage_time_block,42,decision_tree,label,SSH-Patator,482,0,0,4,478
+leakage_time_block,42,decision_tree,label,Web Attack - Brute Force,220,0,0,5,215
+leakage_time_block,42,decision_tree,label,Web Attack - Sql Injection,3,0,0,0,3
+leakage_time_block,42,decision_tree,label,Web Attack - XSS,97,0,0,7,90
+leakage_time_block,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32664,13460,2,53,19149
+leakage_time_block,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30823,17199,2,66,13556
+leakage_time_block,42,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,25955,25648,15,292,0
+leakage_time_block,42,decision_tree,source_file,Monday-WorkingHours.pcap_ISCX.csv,75447,75405,42,0,0
+leakage_time_block,42,decision_tree,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36368,36320,43,5,0
+leakage_time_block,42,decision_tree,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23437,23109,8,12,308
+leakage_time_block,42,decision_tree,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63266,61890,5,4,1367
+leakage_time_block,42,decision_tree,source_file,Wednesday-workingHours.pcap_ISCX.csv,90381,61306,14,976,28085
+leakage_time_block,42,random_forest,label,BENIGN,314468,314387,81,0,0
+leakage_time_block,42,random_forest,label,Bot,292,0,0,292,0
+leakage_time_block,42,random_forest,label,DDoS,19202,0,0,61,19141
+leakage_time_block,42,random_forest,label,DoS GoldenEye,1542,0,0,3,1539
+leakage_time_block,42,random_forest,label,DoS Hulk,25927,0,0,1038,24889
+leakage_time_block,42,random_forest,label,DoS Slowhttptest,784,0,0,18,766
+leakage_time_block,42,random_forest,label,DoS slowloris,807,0,0,82,725
+leakage_time_block,42,random_forest,label,FTP-Patator,889,0,0,12,877
+leakage_time_block,42,random_forest,label,Heartbleed,1,0,0,0,1
+leakage_time_block,42,random_forest,label,Infiltration,5,0,0,2,3
+leakage_time_block,42,random_forest,label,PortScan,13622,0,0,63,13559
+leakage_time_block,42,random_forest,label,SSH-Patator,482,0,0,28,454
+leakage_time_block,42,random_forest,label,Web Attack - Brute Force,220,0,0,2,218
+leakage_time_block,42,random_forest,label,Web Attack - Sql Injection,3,0,0,0,3
+leakage_time_block,42,random_forest,label,Web Attack - XSS,97,0,0,10,87
+leakage_time_block,42,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32664,13459,3,61,19141
+leakage_time_block,42,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,30823,17197,4,63,13559
+leakage_time_block,42,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,25955,25649,14,292,0
+leakage_time_block,42,random_forest,source_file,Monday-WorkingHours.pcap_ISCX.csv,75447,75438,9,0,0
+leakage_time_block,42,random_forest,source_file,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,36368,36325,38,2,3
+leakage_time_block,42,random_forest,source_file,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,23437,23109,8,12,308
+leakage_time_block,42,random_forest,source_file,Tuesday-WorkingHours.pcap_ISCX.csv,63266,61893,2,40,1331
+leakage_time_block,42,random_forest,source_file,Wednesday-workingHours.pcap_ISCX.csv,90381,61317,3,1141,27920
+leakage_day_holdout,42,logistic_regression,label,BENIGN,375518,375141,377,0,0
+leakage_day_holdout,42,logistic_regression,label,Bot,1953,0,0,1953,0
+leakage_day_holdout,42,logistic_regression,label,DDoS,128016,0,0,43968,84048
+leakage_day_holdout,42,logistic_regression,label,PortScan,90819,0,0,90654,165
+leakage_day_holdout,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,217767,89638,113,43968,84048
+leakage_day_holdout,42,logistic_regression,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,205494,114551,124,90654,165
+leakage_day_holdout,42,logistic_regression,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,173045,170952,140,1953,0
+leakage_day_holdout,42,decision_tree,label,BENIGN,375518,375440,78,0,0
+leakage_day_holdout,42,decision_tree,label,Bot,1953,0,0,1953,0
+leakage_day_holdout,42,decision_tree,label,DDoS,128016,0,0,47315,80701
+leakage_day_holdout,42,decision_tree,label,PortScan,90819,0,0,90428,391
+leakage_day_holdout,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,217767,89721,30,47315,80701
+leakage_day_holdout,42,decision_tree,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,205494,114657,18,90428,391
+leakage_day_holdout,42,decision_tree,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,173045,171062,30,1953,0
+leakage_day_holdout,42,random_forest,label,BENIGN,375518,375354,164,0,0
+leakage_day_holdout,42,random_forest,label,Bot,1953,0,0,1953,0
+leakage_day_holdout,42,random_forest,label,DDoS,128016,0,0,106848,21168
+leakage_day_holdout,42,random_forest,label,PortScan,90819,0,0,90719,100
+leakage_day_holdout,42,random_forest,source_file,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,217767,89701,50,106848,21168
+leakage_day_holdout,42,random_forest,source_file,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,205494,114626,49,90719,100
+leakage_day_holdout,42,random_forest,source_file,Friday-WorkingHours-Morning.pcap_ISCX.csv,173045,171027,65,1953,0
