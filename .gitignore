@@ -1,0 +1,16 @@
+# Large data files (download with the steps in data/README.md, then run src/data.py)
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+*.key
+.streamlit/secrets.toml
