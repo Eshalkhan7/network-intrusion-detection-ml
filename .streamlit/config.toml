@@ -1,0 +1,65 @@
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#00808A"
+backgroundColor = "#F2F5F8"
+secondaryBackgroundColor = "#E5EAF0"
+textColor = "#13263D"
+linkColor = "#00808A"
+borderColor = "#D2DAE4"
+showWidgetBorder = true
+baseRadius = "0.4rem"
+buttonRadius = "0.4rem"
+redColor = "#C8382E"
+greenColor = "#2E8A60"
+blueColor = "#00808A"
+font = "IBM Plex Sans, system-ui, sans-serif"
+headingFont = "IBM Plex Sans Condensed, IBM Plex Sans, sans-serif"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+dataframeHeaderBackgroundColor = "#E5EAF0"
+dataframeBorderColor = "#D2DAE4"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/ibm-plex-sans-latin-400-normal.woff2"
+weight = "400"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/ibm-plex-sans-latin-500-normal.woff2"
+weight = "500"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/ibm-plex-sans-latin-600-normal.woff2"
+weight = "600"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans Condensed"
+url = "app/static/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2"
+weight = "600"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans Condensed"
+url = "app/static/fonts/ibm-plex-sans-condensed-latin-700-normal.woff2"
+weight = "700"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#0F2238"
+secondaryBackgroundColor = "#193250"
+textColor = "#DCE5F0"
+borderColor = "#2A4466"
+linkColor = "#5FD0D8"
