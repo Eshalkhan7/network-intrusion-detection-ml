@@ -6,8 +6,8 @@ Team: Eman Rukhsar (4664, team lead), Eshal Khan (4695), Malaika Amir (4643)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Eshalkhan7/network-intrusion-detection-ml/blob/main/notebooks/NIDS_CICIDS2017_Colab.ipynb)
 
 **Documents**
-- Final project report: [`docs/Final_Research_Report.pdf`](docs/Final_Research_Report.pdf) ([Word](docs/Final_Research_Report.docx))
-- Research paper (IEEE format): [`docs/Research_Paper_IEEE.pdf`](docs/Research_Paper_IEEE.pdf) ([Word](docs/Research_Paper_IEEE.docx))
+- Final project report: [`docs/NIDS_Final_Report.pdf`](docs/NIDS_Final_Report.pdf) ([Word](docs/NIDS_Final_Report.docx))
+- Research paper (IEEE format): [`docs/NIDS_Research_Paper_IEEE.pdf`](docs/NIDS_Research_Paper_IEEE.pdf) ([Word](docs/NIDS_Research_Paper_IEEE.docx))docs/Research_Paper_IEEE.docx))
 - Colab notebook: [`notebooks/NIDS_CICIDS2017_Colab.ipynb`](notebooks/NIDS_CICIDS2017_Colab.ipynb)
 - Live app: _add the Streamlit Community Cloud URL here after deployment_
 
